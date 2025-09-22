@@ -1,0 +1,15 @@
+<<<<<<< HEAD
+fastapi
+uvicorn
+joblib
+numpy
+pydantic
+scikit-learn
+=======
+fastapi
+uvicorn
+joblib
+numpy
+pydantic
+scikit-learn
+>>>>>>> 4825a8c6a7f54ff0493e825a0e9268e73109c063
